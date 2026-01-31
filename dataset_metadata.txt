@@ -1,0 +1,40 @@
+================================================================================
+MEDICAL SYMPTOM DATASET METADATA
+================================================================================
+
+Generated: 2026-01-17 12:06:06
+Random Seed: 42
+Total Samples: 658
+Total Features: 18
+Total Conditions: 7
+
+Features:
+   1. fever
+   2. cough
+   3. headache
+   4. vomiting
+   5. chest_pain
+   6. fatigue
+   7. diarrhea
+   8. shortness_of_breath
+   9. runny_nose
+  10. sore_throat
+  11. body_aches
+  12. chills
+  13. loss_of_appetite
+  14. nausea
+  15. sweating
+  16. dizziness
+  17. abdominal_pain
+  18. congestion
+
+Conditions:
+  - cold: 78 samples
+  - flu: 124 samples
+  - food_poisoning: 93 samples
+  - gastritis: 83 samples
+  - healthy: 78 samples
+  - heart_issue: 107 samples
+  - migraine: 95 samples
+
+================================================================================
